@@ -8,6 +8,8 @@
 
 <p align="center">Building intelligent systems and practical software products.</p>
 
+<p align="center"><img src="assets/header-banner.svg" alt="" width="100%" /></p>
+
 <a href="https://linkedin.com/in/bhat-mudasir"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mudasirafaq31@outlook.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-344054?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/Mudasir-Afaq-Bhat"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -60,7 +62,7 @@ Alongside my professional work in AI and data automation, I have founded technol
 <tr>
 <td width="50%" valign="top">
 
-<h3>PropSpect Pro</h3>
+<h3><img src="assets/propspect-pro-logo.png" alt="PropSpect Pro logo" width="30" height="30" align="absmiddle" />&nbsp; PropSpect Pro</h3>
 <p><strong>AI-powered property inventory & reporting</strong></p>
 <p>A platform designed to transform unstructured property inspection inputs into structured reports and actionable property data.</p>
 <ul>
@@ -74,7 +76,7 @@ Alongside my professional work in AI and data automation, I have founded technol
 </td>
 <td width="50%" valign="top">
 
-<h3>Sixth Sense AI</h3>
+<h3><img src="assets/sixth-sense-ai-logo.png" alt="Sixth Sense AI logo" width="30" height="30" align="absmiddle" />&nbsp; Sixth Sense AI</h3>
 <p><strong>Intelligent conversational sales technology</strong></p>
 <p>An AI-powered conversational sales platform built around voice assistants and adaptive, model-driven sales interactions.</p>
 <ul>
@@ -83,6 +85,7 @@ Alongside my professional work in AI and data automation, I have founded technol
 <li>Connected voice AI, machine-learning models, APIs and data workflows.</li>
 <li>Led system design, development, testing and deployment.</li>
 </ul>
+<a href="https://github.com/Mudasir-Afaq-Bhat/Sixth-Sense-AI"><img src="https://img.shields.io/badge/Explore%20Sixth%20Sense%20AI-152B35?style=for-the-badge&logo=github&logoColor=white" alt="Explore Sixth Sense AI" /></a>
 
 </td>
 </tr>
