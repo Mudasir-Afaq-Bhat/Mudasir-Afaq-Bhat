@@ -2,7 +2,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:101827,50:173B4D,100:16A6A1&text=Mudasir%20Afaq&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=AI%20%26%20Data%20Automation%20%7C%20Digital%20Innovation%20%7C%20Venture%20Building&descAlignY=63&descSize=16" width="100%" alt="Mudasir Afaq — AI and Data Automation, Digital Innovation, Venture Building" />
+<h1 align="center">MUDASIR AFAQ</h1>
+
+<p align="center"><strong>AI &amp; DATA AUTOMATION&nbsp; • &nbsp;DIGITAL INNOVATION&nbsp; • &nbsp;VENTURE BUILDING</strong></p>
+
+<p align="center">Building intelligent systems and practical software products.</p>
 
 <a href="https://linkedin.com/in/bhat-mudasir"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mudasirafaq31@outlook.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-344054?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
@@ -141,6 +145,6 @@ I'm always interested in connecting with people building useful technology, expl
 
 *Building practical technology. Turning ideas into products.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:16A6A1,100:101827" width="100%" alt="" />
+<hr />
 
 </div>
