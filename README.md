@@ -2,13 +2,9 @@
 
 <div align="center">
 
-<h1 align="center">MUDASIR BHAT</h1>
+<img src="assets/header-banner.png" alt="Mudasir Bhat — AI &amp; Data Automation · Digital Innovation · Venture Building. Building intelligent systems and practical software products." width="100%" />
 
-<p align="center"><strong>AI &amp; DATA AUTOMATION&nbsp; • &nbsp;DIGITAL INNOVATION&nbsp; • &nbsp;VENTURE BUILDING</strong></p>
-
-<p align="center">Building intelligent systems and practical software products.</p>
-
-<p align="center"><img src="assets/header-banner.svg" alt="" width="100%" /></p>
+<br />
 
 <a href="https://linkedin.com/in/bhat-mudasir"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:mudasirafaq31@outlook.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-344054?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
