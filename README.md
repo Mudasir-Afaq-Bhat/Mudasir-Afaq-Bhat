@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<h1 align="center">MUDASIR AFAQ</h1>
+<h1 align="center">MUDASIR BHAT</h1>
 
 <p align="center"><strong>AI &amp; DATA AUTOMATION&nbsp; • &nbsp;DIGITAL INNOVATION&nbsp; • &nbsp;VENTURE BUILDING</strong></p>
 
@@ -138,7 +138,7 @@ Relevant focus: Artificial Intelligence, Machine Learning, Data Structures & Alg
 
 I'm always interested in connecting with people building useful technology, exploring applied AI or working on ambitious ideas.
 
-<a href="https://linkedin.com/in/bhat-mudasir"><img src="https://img.shields.io/badge/LinkedIn-Mudasir%20Afaq-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
+<a href="https://linkedin.com/in/bhat-mudasir"><img src="https://img.shields.io/badge/LinkedIn-Mudasir%20Bhat-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
 <a href="mailto:mudasirafaq31@outlook.com"><img src="https://img.shields.io/badge/Email-mudasirafaq31%40outlook.com-D14836?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email Mudasir" /></a>
 
 <br />
