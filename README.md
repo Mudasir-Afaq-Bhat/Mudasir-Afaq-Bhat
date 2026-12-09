@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/header-banner-dark.png" alt="Mudasir Bhat — AI &amp; Data Automation · Digital Innovation · Venture Building. Building intelligent systems and practical software products." width="100%" />
+<img src="assets/header-banner-graphite.png" alt="Mudasir Bhat — AI &amp; Data Automation · Digital Innovation · Venture Building. Building intelligent systems and practical software products." width="100%" />
 
 <br />
 
